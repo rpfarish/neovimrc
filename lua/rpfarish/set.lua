@@ -58,3 +58,12 @@ end)
 
 -- Enable faster Lua module loading
 vim.loader.enable()
+
+vim.api.nvim_set_hl(0, "Cursor", {
+	bg = "#f5c2e7",
+	fg = "#191724",
+})
+
+vim.api.nvim_set_hl(0, "CursorLine", {
+	bg = "#292738",
+})

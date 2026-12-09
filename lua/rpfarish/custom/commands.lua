@@ -40,4 +40,12 @@ function M.main()
 	return nil
 end
 
+function M.leetcode()
+	local ft = vim.bo.filetype
+	if ft == "python" then
+		return "uv run main.py " .. vim.fn.expand("%")
+	end
+	return nil
+end
+
 return M

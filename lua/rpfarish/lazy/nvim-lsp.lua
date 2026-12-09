@@ -40,8 +40,8 @@ return {
 					completion = {
 						menu = { draw = { treesitter = { "lsp" } } },
 						documentation = {
-							auto_show = true,
-							auto_show_delay_ms = 200,
+							auto_show = false,
+							-- auto_show_delay_ms = 200,
 						},
 					},
 					signature = { enabled = true },
@@ -153,7 +153,13 @@ return {
 			local servers = {
 				marksman = { filetypes = { "markdown", "md" } },
 				clangd = {},
-				ruff = { cmd = { "ruff", "server" } },
+				ruff = {
+					cmd = { "ruff", "server" },
+					on_attach = function(client)
+						client.server_capabilities.hoverProvider = false
+					end,
+				},
+				ty = {},
 				rust_analyzer = {
 					settings = {
 						["rust-analyzer"] = {

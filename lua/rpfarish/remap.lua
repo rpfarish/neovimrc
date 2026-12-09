@@ -30,7 +30,9 @@ set("n", "<C-S-k>", "<cmd>cprev<CR>zz", { desc = "Prev in quickfix" })
 vim.keymap.set("n", "<C-S-f>", "<cmd>silent !tmux neww tmux-sessionizer<CR>")
 
 -- LSP
-set("n", "K", vim.lsp.buf.hover, { desc = "LSP Hover" })
+vim.keymap.set("n", "K", function()
+	vim.lsp.buf.hover({ border = "rounded" })
+end, { desc = "LSP Hover" })
 
 -- Better indenting
 set("v", "<", "<gv", { desc = "Indent left and reselect" })

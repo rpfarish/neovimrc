@@ -33,17 +33,24 @@ return {
 				desc = "LeetCode Toggle Description",
 			})
 
-			vim.keymap.set("n", "<leader>rp", function()
-				vim.cmd("w")
-				vim.fn.jobstart({ "python3", vim.fn.expand("%") }, {
-					stdout_buffered = true,
-					on_stdout = function(_, data)
-						if data then
-							print(table.concat(data, "\n"))
-						end
-					end,
-				})
+			vim.keymap.set("n", "<leader>lc", "<cmd>Leet console<CR>", {
+				desc = "LeetCode Toggle Console",
+			})
+
+			local leetcode_dir = vim.fn.expand("~/.local/share/nvim/leetcode/")
+
+			vim.keymap.set("n", "<leader>tl", function()
+				local testcase = require("leetcode.utils").curr_question().console.testcase:content()
+				local lines = vim.split(testcase, "\n")
+				vim.fn.writefile(lines, vim.fn.expand("~/.local/share/nvim/leetcode/test.txt"))
+				vim.notify("Wrote test.txt from leetcode")
 			end)
+
+			vim.keymap.set("n", "<leader>la", function()
+				local lines = vim.api.nvim_buf_get_lines(0, 0, -1, false)
+				vim.fn.writefile(lines, leetcode_dir .. "ans.txt")
+				vim.notify("Wrote ans.txt")
+			end, { buffer = true })
 		end
 	end,
 }

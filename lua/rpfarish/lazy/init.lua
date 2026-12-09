@@ -3,6 +3,7 @@ return {
 	-- require("rpfarish.lazy.vim-sleuth"),
 	require("rpfarish.lazy.guess-indent"),
 	{ "xiantang/darcula-dark.nvim" },
+	{ "bluz71/vim-nightfly-colors", name = "nightfly" },
 
 	require("rpfarish.lazy.telescope"),
 
@@ -29,4 +30,6 @@ return {
 	require("rpfarish.lazy.git-signs"),
 	require("rpfarish.lazy.dropbar"),
 	require("rpfarish.lazy.dressing"),
+
+	require("rpfarish.lazy.deadcolumn"),
 }

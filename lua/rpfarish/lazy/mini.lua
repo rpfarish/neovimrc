@@ -9,7 +9,14 @@ return { -- Collection of various small independent plugins/modules
 		--  - yinq - [Y]ank [I]nside [N]ext [Q]uote
 		--  - ci'  - [C]hange [I]nside [']quote
 		--  - g[(  - [G]o to left [(] open paren
-		require("mini.ai").setup({ n_lines = 500 })
+		require("mini.ai").setup({
+			n_lines = 500,
+
+			custom_textobjects = {
+				f = require("mini.ai").gen_spec.treesitter({ a = "@function.outer", i = "@function.inner" }),
+				c = require("mini.ai").gen_spec.treesitter({ a = "@class.outer", i = "@class.inner" }),
+			},
+		})
 
 		-- Add/delete/replace surroundings (brackets, quotes, etc.)
 		--

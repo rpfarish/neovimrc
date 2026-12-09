@@ -26,4 +26,9 @@ function M.run_main()
 	run(cmd)
 end
 
+function M.run_leetcode_test()
+	local cmd = commands.leetcode()
+	run(cmd)
+end
+
 return M
