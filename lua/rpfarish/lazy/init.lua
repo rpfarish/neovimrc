@@ -32,4 +32,6 @@ return {
 	require("rpfarish.lazy.dressing"),
 
 	require("rpfarish.lazy.deadcolumn"),
+	require("rpfarish.lazy.image"),
+	require("rpfarish.lazy.focal"),
 }

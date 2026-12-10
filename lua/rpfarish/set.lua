@@ -67,3 +67,6 @@ vim.api.nvim_set_hl(0, "Cursor", {
 vim.api.nvim_set_hl(0, "CursorLine", {
 	bg = "#292738",
 })
+
+-- Auto reload files on change
+opt.autoread = true

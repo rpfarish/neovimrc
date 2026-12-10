@@ -24,7 +24,7 @@ return {
 		{ "<leader>s.", "<cmd>Telescope oldfiles<cr>", desc = '[S]earch Recent Files ("." for repeat)' },
 		{ "<leader>so", "<cmd>Telescope oldfiles<cr>", desc = "[S]earch [O]ld Files" },
 		{ "<leader><leader>", "<cmd>Telescope buffers<cr>", desc = "[ ] Find existing buffers" },
-		{ "<leader>l", "<cmd>Telescope colorscheme<cr>", desc = "Colorscheme picker" },
+		{ "<leader>cc", "<cmd>Telescope colorscheme<cr>", desc = "Colorscheme picker" },
 		{ "<leader>:", "<cmd>Telescope command_history<cr>", desc = "Command history" },
 		-- Custom keymaps that need functions
 		{
