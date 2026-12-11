@@ -15,6 +15,8 @@ return { -- Collection of various small independent plugins/modules
 			custom_textobjects = {
 				f = require("mini.ai").gen_spec.treesitter({ a = "@function.outer", i = "@function.inner" }),
 				c = require("mini.ai").gen_spec.treesitter({ a = "@class.outer", i = "@class.inner" }),
+				i = require("mini.ai").gen_spec.treesitter({ a = "@conditional.outer", i = "@conditional.inner" }),
+				r = require("mini.ai").gen_spec.treesitter({ a = "@loop.outer", i = "@loop.inner" }),
 			},
 		})
 

@@ -50,6 +50,11 @@ vim.api.nvim_create_autocmd("FileType", {
 	desc = "Configure oil.nvim keymaps",
 })
 
+vim.api.nvim_create_user_command("ClearCursors", function()
+	local ns = vim.api.nvim_create_namespace("nvim.multicursor")
+	vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
+end, {})
+
 -- Transparency Toggle
 local transparency_enabled = false
 

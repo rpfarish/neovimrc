@@ -60,6 +60,8 @@ return {
 						["ic"] = "@class.inner",
 						["ii"] = "@conditional.inner",
 						["ai"] = "@conditional.outer",
+						["ar"] = "@loop.outer",
+						["ir"] = "@loop.inner",
 					},
 				},
 			})
